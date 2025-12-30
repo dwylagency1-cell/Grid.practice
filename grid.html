@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+    <link rel="stylesheet" href="grid.css">
+</head>
+<body style="padding-bottom: 1000px;">
+    <div style="
+        display: grid;
+        grid-template-columns: 100px 100px; ">
+        <div style="background-color: aqua;">div1</div>
+        <div style="background-color: lightpink;">div2<p>text</p></div>
+    </div>
+    <div style="
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: 100px 100px 200px; ">
+        <div style="background-color: aqua;">100px</div>
+        <div style="background-color: lightpink;">100px<p>text</p></div>
+        <div style="background-color: aqua;">200px</div>
+        <div style="background-color: lightpink;">100px</div>
+    </div>
+    <div style="
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: 100px 1fr; ">
+        <div style="background-color: aqua;">100px</div>
+        <div style="background-color: lightpink;">1fr</div>
+    </div>
+    <div style="
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr; 
+        column-gap: 20px;
+        row-gap: 40px;">
+        <div style="background-color: aqua; height: 200px;">1fr</div>
+        <div style="background-color: lightpink ;height: 200px;">1fr</div>
+        <div style="background-color: aqua; height: 200px;">1fr</div>
+        <div style="background-color: lightpink ;height: 200px;">1fr</div>
+        <div style="background-color: aqua; height: 200px;">1fr</div>
+        <div style="background-color: lightpink ;height: 200px;">1fr</div>
+    </div>
+
+    <div style="
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: 200px 75px;">
+        <div style="background-color: aqua ;">200px</div>
+        <div style="background-color: lightpink;">75px</div>
+    </div>
+    <div style="
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: 50px 90px 50px;">
+        <div style="background-color: aqua;">col1</div>
+        <div style="background-color: lightpink;">col2</div>
+        <div style="background-color: aqua;">col3</div>
+    </div>
+    <div style="
+        margin-top: 30px;
+        column-gap: 30px;
+        row-gap: 10px;
+        display: grid;
+        grid-template-columns: 200px 200px 200px;">
+        <div style="background-color: lightpink;">col1</div>
+        <div style="background-color: lightpink;">col2</div>
+        <div style="background-color: lightpink;">col3</div>
+        <div style="background-color: lightpink;">col4</div>
+        <div style="background-color: lightpink;">col5</div>
+        <div style="background-color: lightpink;">col6</div>
+    </div>
+    <br>
+    <br>
+    <div style="display: grid;
+    grid-template-columns: 200px 200px 200px;
+    column-gap: 20px;">
+        <div style='
+        width: 200px;
+        height: 300px;
+        border-style: solid;'>
+            <img class="img" src="eye.png">
+            <div class="div">
+                <strong><p class="para">Grind</p></strong>
+                <p class="para2">10 mutual friends</p>
+                <button class="button">Add Friend</button>
+            </div>
+        </div>
+        <div style='
+        width: 200px;
+        height: 300px;
+        border-style: solid;'>
+            <img class="img" src="gun.png">
+            <div class="div">
+                <strong><p class="para">Gun</p></strong>
+                <p class="para2">16 mutual friends</p>
+                <button class="button">Add Friend</button>
+            </div>
+        </div>
+        <div style='
+        width: 200px;
+        height: 300px;
+        border-style: solid;'>
+            <img class="img" src="happy.png">
+            <div class="div">
+                <strong><p class="para">Happy Man</p></strong>
+                <p class="para2">0 mutual friends</p>
+                <button class="button">Add Friend</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
